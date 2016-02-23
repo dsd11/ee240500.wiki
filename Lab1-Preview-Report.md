@@ -16,8 +16,10 @@ Questions about the topic or our lab
 Introduce OS kernel and file system
 
 Introduction
-GCC是GNU Compiler Collection之縮寫，是一個由GNU基金會所主持的完全開源的綜合編譯器(Compiler)。支援C/C++、Fortran、Pascal、Objective-C、Java等語言。以前的原名是GNU C Compiler因為當時只支援C語言，隨著Unix家族的擴張功能也隨之增加，現在GCC已經是Linux及BSD家族的標準編譯器。知名科技公司蘋果電腦的Mac OS X作業系統也採用這個編譯器。
-
+OS-kernel：
+我們說的Linux其實指的就是核心。而核心本身就是一個檔案，這個檔案控制主機的所有硬體並且提供系統所有的功能。開機其實本身就是利用開機管理程式(例如這次實驗的U-Boot)載入核心程式，且在核心載入適當的驅動程式後系統才能正常運作。
+file system：
+檔案系統是電腦儲存與組織資料的方法。檔案系統使用檔案和樹狀目錄等概念幫助使用者(人)管理資料。電腦真正在工作的東西就是硬體，儲存資料也是。檔案系統讓我們使用資料時不必關心資料確切儲存在物理硬碟的哪裡，只要記住這個檔案歸在哪個目錄下還有檔案的名字即可。
 Related parts of our lab
 Ubuntu的標準編譯器也是GCC，因此不論是在做自己的作業或者是project的時候都會不停地使用他來編譯程式。而這次的實驗會透過一個簡單的Helloworld範例來自己用GCC編譯一個Linux程式。
 
