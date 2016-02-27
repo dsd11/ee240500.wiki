@@ -1,4 +1,4 @@
-# Lab1 Preview Report
+# Lab2 Preview Report
 ###Topics
 
 * Booting process of an embedded system board
