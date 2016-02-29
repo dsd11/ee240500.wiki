@@ -49,10 +49,14 @@ make能替我們執行編譯命令，它會檢查原始檔以及由它們產生�
 * **Related parts of our lab**  
 
 
+這次的實驗我們將下載openCV原始碼，裡面有已經寫好的CMakeLists.txt，我們只需要make就可以直接編譯。
 
+小分享：  為了方便預習嵌入式實驗，我買了Intel第六代的CPU最入門款Pentium-G4400(只要台幣2000元)，搭配DDR4的8G記憶體，128G-SSD灌Ubuntu作業系統。編譯kernel花了7分鐘整，編譯openCV花了9分40秒。
 
 * **Questions about the topic or our lab**
 
 
+cmake基本上沒有什麼特別的觀念，只要照著實驗流程就不會出問題。
 
 
+我在自己的PC上處理過fruit.jpg，產生的結果是邊緣偵測（用Canny演算法）。
