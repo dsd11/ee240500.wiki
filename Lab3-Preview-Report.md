@@ -14,11 +14,15 @@
 
 
 * **Related parts of our lab**
+
+
 這次實驗會用到gcc-arm-linux-gnueabihf及g++-arm-linux-gnueabihf在Host上編譯範例程式，再移植到板子上執行。
 
 
 
 * **Questions about the topic or our lab**
+
+
 編譯的指令只是將原本的gcc替換成arm-linux-gnueabihf-gcc，應該是不會有什麼問題。
 
 
