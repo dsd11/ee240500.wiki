@@ -60,3 +60,4 @@ cmake基本上沒有什麼特別的觀念，只要照著實驗流程就不會出
 
 
 我在自己的PC上處理過fruit.jpg，產生的結果是邊緣偵測（用Canny演算法）。
+[Imgur](http://i.imgur.com/tgqBeGE.jpg)![](http://imgur.com/tgqBeGE)
