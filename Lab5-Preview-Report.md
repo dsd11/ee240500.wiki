@@ -22,7 +22,7 @@ lab中三軸加速器FRDM-KL25Z連接到Nitrogen6x，並在PC上讀取測量到�
 
 
 * **Questions about the topic or our lab**
-
+無
 
 
 
@@ -61,9 +61,9 @@ Django 是一個用 Python 所寫的高階網頁框架，它可以讓人快速�
 
 
 * **Related parts of our lab**  
-
+在實驗中，我們在板子上架http servers，把三軸加速感測器的資料傳到網路上繪製成圖表，並用動態網頁的方式讓圖表不斷更新。
 
 
 
 * **Questions about the topic or our lab**
-
+無
