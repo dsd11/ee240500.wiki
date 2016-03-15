@@ -16,6 +16,8 @@
 * **Related parts of our lab**
 
 
+lab中三軸加速器FRDM-KL25Z連接到Nitrogen6x，並在PC上讀取測量到的資料。
+
 
 
 
