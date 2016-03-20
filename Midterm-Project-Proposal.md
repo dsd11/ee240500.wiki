@@ -38,4 +38,4 @@ OpenCV
 
 ### Schematic or flow diagram of your system
 
-在Nitrogen6X上架一個camera，利用OpenCV辨識前方的紅綠燈等路標，甚至移動中的物體，除了影像辨識外會利用距離感測器輔助判斷。另外，偵測到黃色STOP標制，紅燈及移動中的障礙物時，蜂鳴器將發出警報。
+在Nitrogen6X上架一個camera，利用OpenCV辨識前方的紅綠燈等路標，甚至移動中的物體，除了影像辨識外會利用距離感測器輔助判斷。另外，偵測到黃色STOP標制，紅燈及移動中的障礙物時，蜂鳴器將發出警報。過程中所辨識出的資訊全部都會用網頁的方式顯示出來。
