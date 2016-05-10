@@ -46,7 +46,4 @@ In this lab, we will use HMC5883L as our digital compass.
 
 * **Questions about the topic or our lab**
 
-如果是一步一步照著實驗流程走應該是不會有問題。
-
-
-比較好奇的是不知道多久以後才有能力針對不同硬體編寫kernel（大學好像沒有這方面的課程？）
+No.
