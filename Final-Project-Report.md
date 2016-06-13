@@ -27,6 +27,13 @@ d.需要在10秒內對攝影機比出特定手勢離開警戒模式(解鎖)，�
 一開始先啟動臉部偵測的Python code，我在Python code中加入了subprocess外部程式呼叫，一旦偵測到臉部，便會執行XBee_test程式發送一字元指令告訴車子進入警戒模式，隨後呼叫另一個外部程式手勢辨識。在手勢辨識程式啟動後若偵測到特定的手勢則會呼叫XBee_test發送一字元指令解鎖。
 
 
+※subprocess examples:
+
+
+subprocess.Popen(["/home/ell/project/XBee_test1", "/dev/ttyUSB0"])
+
+
+subprocess.Popen(["python", "/home/ell/project/gesture-opencv/gesture.py"])
 
 
 
