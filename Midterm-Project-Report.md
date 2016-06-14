@@ -77,4 +77,4 @@ Linux核心作業系統的host端並裝有支援Canvas的瀏覽器
 4. Copy of my codes, applications
 
 
-詳見資料夾：Copy_of_my_codes。遊戲主程式碼為index.html，框架架構參考frame.html。kl25_sensors.c內容大致相同，主要更動為調整sample間隔及數量。
+詳見：midterm.zip。遊戲主程式碼為index.html，框架架構參考frame.html。kl25_sensors.c內容大致相同，主要更動為調整sample間隔及數量。
